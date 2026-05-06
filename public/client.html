@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Калькулятор мягких окон</title>
+  <style>body{margin:0;background:#f3f4f6}</style>
+</head>
+<body>
+  <div id="soft-window-calc"></div>
+  <script>
+    const slug = new URLSearchParams(location.search).get('slug') || location.pathname.split('/').pop() || 'demo';
+    const s = document.createElement('script');
+    s.src = '/widget.js';
+    s.dataset.client = slug;
+    document.body.appendChild(s);
+  </script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/widget.js", "destination": "/api/widget" },
+    { "source": "/client/:slug", "destination": "/client.html?slug=:slug" }
+  ]
+}
